@@ -16,7 +16,7 @@ logger = logging.getLogger("ransomshield.canary")
 # through the tree in name order hits a canary before any real record.
 CANARY_PATTERNS = [
     ("000_urgent_rounds_notes", ""),                      # repo root
-    ("000_handover_icu_pending", "patient_records"),
+    ("000_handover_pending", "patient_records"),
     ("000_vitals_overflow_ledger", "radiology"),
     ("000_pharma_shortage_list", "pharmacy"),
     ("000_admission_batch_pending", "admin"),

@@ -1,0 +1,1 @@
+Patient: Priya Sharma | Aadhaar: XXXX-XXXX-5678 | DOB: 1990-07-22 | Diagnosis: Hypertension

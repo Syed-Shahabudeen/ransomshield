@@ -20,7 +20,7 @@ public class CanaryFileManager {
 
     static {
         PATTERNS.put("000_urgent_rounds_notes", "");
-        PATTERNS.put("000_handover_icu_pending", "patient_records");
+        PATTERNS.put("000_handover_pending", "patient_records");
         PATTERNS.put("000_vitals_overflow_ledger", "radiology");
         PATTERNS.put("000_pharma_shortage_list", "pharmacy");
         PATTERNS.put("000_admission_batch_pending", "admin");

@@ -135,9 +135,9 @@ def _create_dummy_files():
         (TARGET_DIR / sd).mkdir(parents=True, exist_ok=True)
 
     sample_data = [
-        ("patient_records/patient_001_aadhaar.txt", "Patient: Ramesh Kumar | Aadhaar: XXXX-XXXX-1234 | DOB: 1985-03-12 | Blood: O+"),
-        ("patient_records/patient_002_records.txt", "Patient: Priya Sharma | Aadhaar: XXXX-XXXX-5678 | DOB: 1990-07-22 | Diagnosis: Hypertension"),
-        ("patient_records/admission_log_2024.csv", "id,name,date,ward\n1,Kumar R,2024-09-01,ICU\n2,Sharma P,2024-09-02,General"),
+        ("patient_records/record_001.txt", "Patient: Synthetic Patient A | ID: XXXX-1234 | DOB: 1985-03-12 | Blood: O+"),
+        ("patient_records/record_002.txt", "Patient: Synthetic Patient B | ID: XXXX-5678 | DOB: 1990-07-22 | Diagnosis: Hypertension"),
+        ("patient_records/admission_log.csv", "id,name,date,ward\n1,Patient A,2024-09-01,ICU\n2,Patient B,2024-09-02,General"),
         ("radiology/xray_report_001.txt", "X-Ray Report | Patient ID: 001 | Date: 2024-09-10 | Findings: No abnormality detected"),
         ("radiology/mri_scan_002.txt", "MRI Report | Patient ID: 002 | Sequence: T2 | Findings: Normal brain morphology"),
         ("pharmacy/drug_inventory.csv", "drug,quantity,expiry\nParacetamol,500,2025-12\nAmoxicillin,200,2025-06"),
